@@ -1,5 +1,13 @@
 # projects
+### Swiss Transit AI (Swiss AI Weeks Hackathon, September 2026)
 
+![Swiss Transit AI route map, timetable results and workflow](swiss-transit-ai-collage.jpe
+
+If you ask a chatbot how to get from Zurich to Geneva, an answer that sounds right isn't much use if the timetable is wrong. At the Swiss AI Weeks Hackathon in Zurich, we built Swiss Transit AI so you could ask in your own words and find a connection without looking up each train separately. We used MCP to connect the chat to official Swiss public transport timetables so it could check them before answering.
+
+We also wanted our map to show where you'd need to change trains. The route data didn't always include coordinates for transfer stations. In the version we worked on after the hackathon, our map also shows the stops in between. In the Zurich-to-Geneva demo, for example, you can click Bern or Lausanne to see when to change trains without digging through a list of times.
+
+What we took away from the project is that a correct answer isn't always easy to use. Official timetables tell you which trains you can take. The map helps you see how the connections fit together. We needed both to make the answer useful for planning a trip.
 
 
 ### CouchSync, a group movie picker (2026)
