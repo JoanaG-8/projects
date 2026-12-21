@@ -1,7 +1,7 @@
 # projects
 ### Swiss Transit AI (Swiss AI Weeks Hackathon, September 2026)
 
-![Swiss Transit AI route map, timetable results and workflow](swiss-transit-ai-collage.jpe
+![Swiss Transit AI route map, timetable results and workflow](swiss-transit-ai-collage.jpeg)
 
 If you ask a chatbot how to get from Zurich to Geneva, an answer that sounds right isn't much use if the timetable is wrong. At the Swiss AI Weeks Hackathon in Zurich, we built Swiss Transit AI so you could ask in your own words and find a connection without looking up each train separately. We used MCP to connect the chat to official Swiss public transport timetables so it could check them before answering.
 
