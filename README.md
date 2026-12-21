@@ -1,4 +1,5 @@
-# projects
+# Selected Projects
+
 ### Swiss Transit AI (Swiss AI Weeks Hackathon, September 2026)
 
 ![Swiss Transit AI route map, timetable results and workflow](swiss-transit-ai-collage.jpeg)
