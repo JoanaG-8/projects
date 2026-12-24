@@ -25,7 +25,7 @@ We placed fourth in the Galtea challenge.
 
 ### Mobile Robot with ROS 2 (May–June)
 
-![The mobile robot and its test interface](./ros2-mobile-robot-collage.jpg)
+![The mobile robot and its test interface](./ros2-mobile-robot-collage.jpeg)
 
 [Watch the robot in motion](./ros2-mobile-robot-demo.mp4)
 
