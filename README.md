@@ -25,12 +25,12 @@ We placed fourth in the Galtea challenge.
 
 ### Mobile Robot with ROS 2 (May–June)
 
+![The mobile robot and its test interface](./ros2-mobile-robot-collage.jpg)
+
+[Watch the robot in motion](./ros2-mobile-robot-demo.mp4)
+
 My first experience with robotics was helping out on someone else's final-year project: a mobile robot built with ROS 2.
 
 I ran tests to see whether the robot followed its planned paths and how it moved at different speeds. To make testing easier, I added a way to load movement instructions in the interface, run them one step at a time, and save the data to review later.
 
 Working on this project made me realize how much I enjoyed robotics and made me want to keep learning.
-
-![The mobile robot and its test interface](./ros2-mobile-robot-collage.jpg)
-
-[Watch the robot in motion](./ros2-mobile-robot-demo.mp4)
